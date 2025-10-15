@@ -2,7 +2,7 @@
 
 export default function Home() {
   return (
-    <div> Hello-Word, Gomes Alberto </div>
+    <div> Hello-Word, Gomes Ricardo Alberto </div>
   )
 }
 
