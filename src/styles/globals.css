@@ -4,5 +4,12 @@
 
 @import "tailwindcss";
 
+main .banner {
+    height: 450px;
+    background-image: url('./../../public/images/desktop/image-header.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
 
 

@@ -8,11 +8,20 @@ export default function Header() {
                 </div>
 
                 {/* Menu */}
-                <ul className="ml-auto">
+                <ul className="flex items-center ml-auto space-x-4">
                     <li>
                         <a href="#" className="text-sm text-gray-600 hover:text-gray-800 hover:underline">Como reservar</a>
+                    </li>
+
+                    <li>
                         <a href="#" className="text-sm text-gray-600 hover:text-gray-800 hover:underline">Sobre nós</a>
+                    </li>
+
+                    <li>
                         <a href="#" className="text-sm text-gray-600 hover:text-gray-800 hover:underline">Informações</a>
+                    </li>
+
+                    <li>
                         <a href="#" className="text-sm text-gray-600 hover:text-gray-800 hover:underline">Contacto</a>
                     </li>
                 </ul>

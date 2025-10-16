@@ -8,7 +8,7 @@ export default function Home() {
       <Header></Header>
       <Banner></Banner>
 
-      Hello-Word, Gomes Ricardo Alberto
+      {/* Hello-Word, Gomes Ricardo Alberto */}
     </div>
   )
 }
