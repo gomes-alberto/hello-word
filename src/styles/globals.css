@@ -12,4 +12,18 @@ main .banner {
     background-position: center;
 }
 
+main .resortImage1 {
+    height: 425px;
+}
 
+main .resortImage2 {
+    height: 200px;
+}
+
+main .resortImage3 {
+    height: 200px;
+}
+
+main .resortImage4 {
+    height: 200px;
+}

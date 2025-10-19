@@ -17,11 +17,11 @@ export default function Banner() {
                         <div className="mt-7">
                             <form action="#" className="space-x-4">
                                 {/* Primeiro Select */}
-                                <select name="" id="" className="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500"> 
+                                <select title="selecionar" name="" id="" className="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500"> 
                                     <option value="">Escolha estado</option>
                                 </select>
 
-                                <select name="" id="" className="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500"> 
+                                <select title="selecionar" name="" id="" className="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500"> 
                                     <option value="">Escolha estado</option>
                                 </select>
 
