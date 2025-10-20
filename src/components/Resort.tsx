@@ -16,16 +16,31 @@ export default function Resort() {
                     <div className="grid grid-cols-4 grid-rows-2 gap-6">
 
                         <div className="relative resortImage1 col-span-2 row-span-2 rounded-lg overflow-hidden">
-                            
+                            <div className="absolute bottom-0 pl-4 pb-4 text-gray-600 font-bold">
+                                Beach Park Resort
+                            </div>
+
                             <Image src={resortImage1} alt="" className="w-full h-full object-cover" />
                         </div>
-                        <div className="resortImage2 col-span-2 h-40 rounded-lg overflow-hidden">
+                        <div className="relative resortImage2 col-span-2 h-40 rounded-lg overflow-hidden">
+                            <div className="absolute bottom-0 pl-4 pb-4 text-gray-600 font-bold">
+                                Beach Park Resort
+                            </div>
+
                             <Image src={resortImage2} alt="" className="w-full h-full object-cover" />
                         </div>
-                        <div className="resortImage3 rounded-lg overflow-hidden">
+                        <div className="relative resortImage3 rounded-lg overflow-hidden">
+                            <div className="absolute bottom-0 pl-4 pb-4 text-gray-600 font-bold">
+                                Beach Park Resort
+                            </div>
+
                             <Image src={resortImage3} alt="" className="w-full h-full object-cover" />
                         </div>
-                        <div className="resortImage4 rounded-lg overflow-hidden">
+                        <div className="relative resortImage4 rounded-lg overflow-hidden">
+                            <div className="absolute bottom-0 pl-4 pb-4 text-gray-600 font-bold">
+                                Beach Park Resort
+                            </div>
+
                             <Image src={resortImage4} alt="" className="w-full h-full object-cover"  />
                         </div>
 
