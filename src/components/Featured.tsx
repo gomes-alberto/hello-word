@@ -4,9 +4,9 @@ import featuredImage from "@/../public/images/desktop/image-transform.jpg"
 export default function Featured() {
     return (
         <main>
-            <section className="container mx-auto px-4 py-10">
-                <div className="flex">
-                    <div className="pr-10">
+            <section className="container max-w-5xl mx-auto px-4 py-20">
+                <div className="flex flex-col-reverse lg:flex-row">
+                    <div className="lg:pr-10">
                         <div className="text-sm text-gray-400 font-medium">RESORT EM DESTAQUE</div>
                         <div className="text-2xl">Ecoresort Praia do Forte Bahia</div>
                         <div className="text-sm text-gray-400 font-medium mt-2">Hotel qualidade 5 estrelas</div>
@@ -54,7 +54,7 @@ export default function Featured() {
                         </div>
                     </div>
 
-                    <div className="flex-shrink-0 ml-auto">
+                    <div className="imageResort flex-shrink-0 lg:ml-auto mb-5 lg:mb-0">
                         <Image src={featuredImage} alt="Ovo" className="w-100"/>
                     </div>
 

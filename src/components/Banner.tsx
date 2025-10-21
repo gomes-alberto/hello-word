@@ -2,7 +2,7 @@ export default function Banner() {
     return (
         <main>
             <div className="banner">
-                <div className="container mx-auto px-4 h-full flex items-center justify-center">
+                <div className="container max-w-5xl mx-auto px-4 h-full flex items-center justify-center">
                     
                     <div>
                         <div className="text-center">
@@ -15,7 +15,7 @@ export default function Banner() {
 
                         {/* Formulário */}
                         <div className="mt-7">
-                            <form action="#" className="space-x-4">
+                            <form action="#" className="grid grid-cols-2 lg:grid-cols-3 gap-4">
                                 {/* Primeiro Select */}
                                 <select title="selecionar" name="" id="" className="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500"> 
                                     <option value="">Escolha estado</option>
@@ -25,7 +25,7 @@ export default function Banner() {
                                     <option value="">Escolha estado</option>
                                 </select>
 
-                                <button className="text-yellow-900 bg-yellow-500 font-medium px-3 py-2">
+                                <button className="col-span-2 lg:col-span-1 inline-flex items-center justify-center text-yellow-900 bg-yellow-500 font-medium px-3 py-2">
                                     Pesquisar resorts
                                 </button>
                             </form>

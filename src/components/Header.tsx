@@ -1,7 +1,7 @@
 export default function Header() {
     return (
         <header>
-            <div className="container mx-auto px-4 h-24 flex items-center">
+            <div className="container max-w-5xl mx-auto px-4 h-24 flex items-center">
                 {/* Logo */}
                 <div className="font-black">
                     LOGO
